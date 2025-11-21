@@ -1,0 +1,492 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #3b2aff 0, #050510 55%);
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.app {
+  max-width: 480px;
+  width: 100%;
+  background: rgba(10, 10, 20, 0.95);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(122, 60, 255, 0.4);
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  font-size: 1.7rem;
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #c4b8ff;
+}
+
+.today-label {
+  font-size: 0.8rem;
+  color: #e0e0ff;
+  background: rgba(122, 60, 255, 0.2);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.tab-button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 12px;
+  border: none;
+  background: #1a1a28;
+  color: #f5f5f5;
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tab-button.active {
+  background: linear-gradient(135deg, #ff7a3c, #ff3c88);
+  font-weight: 600;
+}
+
+.tab-content {
+  min-height: 320px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 12px 0 8px;
+}
+
+p {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.help-text {
+  font-size: 0.85rem;
+  color: #c3c3dd;
+  margin-bottom: 8px;
+}
+
+/* INICIO */
+
+.quick-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.quick-actions button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #3cffb8, #3cbbff);
+  color: #050510;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.quick-actions button:hover,
+.tab-button:hover {
+  opacity: 0.92;
+}
+
+.quote-box {
+  background: #18182a;
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.quote-box p {
+  margin-bottom: 0;
+}
+
+/* Tarjeta motivacional en Inicio */
+
+.home-motivational-card {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  background-image: linear-gradient(
+      135deg,
+      rgba(56, 189, 248, 0.7),
+      rgba(129, 140, 248, 0.9)
+    ),
+    url("https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.home-motivational-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.home-motivational-text {
+  font-size: 0.85rem;
+}
+
+/* FORMULARIOS / CAJAS */
+
+.form-card {
+  background: #181820;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+label {
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+input,
+select,
+textarea {
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #303048;
+  background: #101017;
+  color: #f5f5f5;
+  font-size: 0.9rem;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8b8ba7;
+}
+
+button[type="submit"],
+.secondary-button {
+  margin-top: 4px;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #7a3cff, #ff3c88);
+  color: #f5f5f5;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.secondary-button {
+  background: #1d88ff;
+}
+
+button[type="submit"]:hover,
+.secondary-button:hover {
+  opacity: 0.95;
+}
+
+.plan-box {
+  background: #151522;
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid rgba(122, 60, 255, 0.5);
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+.plan-placeholder {
+  color: #a3a3c7;
+}
+
+/* HISTORIAL */
+
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.history-item {
+  background: #181820;
+  padding: 8px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.history-item span {
+  display: block;
+}
+
+.history-date {
+  color: #b3b3c7;
+  font-size: 0.75rem;
+}
+
+.history-thumb {
+  max-width: 80px;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+
+/* PROGRESO */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.stat-card {
+  background: #181820;
+  padding: 8px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #b3b3c7;
+}
+
+.stat-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.danger-button {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #ff4b4b;
+  color: #f5f5f5;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.danger-button:hover {
+  opacity: 0.92;
+}
+
+.badge-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.badge {
+  margin-left: 6px;
+  font-size: 1rem;
+}
+
+.badge.unlocked {
+  color: #ffd93c;
+}
+
+.badge.locked {
+  color: #8888aa;
+}
+
+/* AMIGOS / COMUNIDAD */
+
+.friend-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.friend-item {
+  background: #181820;
+  padding: 6px 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.friend-rank {
+  font-weight: 700;
+}
+
+.friend-note {
+  justify-content: center;
+}
+
+/* HISTORIA / MOTIVACIÓN */
+
+.story-layout {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.story-text {
+  flex: 2;
+}
+
+.story-photo-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.story-photo {
+  max-width: 100%;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  object-fit: cover;
+}
+
+/* tercera “foto” con frase */
+
+.story-photo-extra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  min-height: 90px;
+  text-align: center;
+  font-size: 0.8rem;
+  background-image: linear-gradient(
+      135deg,
+      rgba(56, 189, 248, 0.7),
+      rgba(129, 140, 248, 0.9)
+    ),
+    url("https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+.story-card {
+  background: #181820;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.motivation-list {
+  list-style: disc;
+  margin-left: 16px;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.motivation-footer {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #e0e0ff;
+}
+
+/* PERFIL */
+
+.profile-summary {
+  margin-top: 12px;
+  background: #181820;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.profile-photo-box {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.profile-photo {
+  max-width: 100px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 480px) {
+  .story-layout {
+    flex-direction: column;
+  }
+
+  .story-photo-box {
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .story-photo {
+    max-width: 48%;
+  }
+}
